@@ -2,6 +2,12 @@
 
 ## Architecture Overview
 
+<img width="623" height="569" alt="Screenshot 2026-03-28 at 1 58 52 PM" src="https://github.com/user-attachments/assets/83bb305a-a71d-41be-a40b-f8d92d105594" />
+
+<img width="626" height="390" alt="Screenshot 2026-03-28 at 1 59 26 PM" src="https://github.com/user-attachments/assets/a0b4fe3d-d3b7-4a45-959d-4419587f7468" />
+
+
+
 ```
 Microservices/Agents
         ↓
