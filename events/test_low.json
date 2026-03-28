@@ -1,0 +1,3 @@
+{
+  "body": "{\"source\": \"api-gateway\", \"severity\": \"low\", \"detail\": {\"message\": \"Rate limit warning\", \"endpoint\": \"/users\"}}"
+}

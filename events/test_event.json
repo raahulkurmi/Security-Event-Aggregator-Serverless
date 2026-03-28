@@ -1,0 +1,14 @@
+{
+  "critical": {
+    "body": "{\"source\": \"auth-service\", \"severity\": \"critical\", \"detail\": {\"message\": \"Brute force detected\", \"ip\": \"1.2.3.4\"}}"
+  },
+  "low": {
+    "body": "{\"source\": \"api-gateway\", \"severity\": \"low\", \"detail\": {\"message\": \"Rate limit warning\", \"endpoint\": \"/users\"}}"
+  },
+  "invalid_ip": {
+    "body": "{\"source\": \"auth-service\", \"severity\": \"critical\", \"detail\": {\"message\": \"Test\", \"ip\": \"999.999.999.999\"}}"
+  },
+  "missing_field": {
+    "body": "{\"source\": \"auth-service\", \"severity\": \"critical\"}"
+  }
+}
